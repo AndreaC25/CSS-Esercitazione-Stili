@@ -1,0 +1,62 @@
+/*applicare i colori*/
+h1 {
+    color: rgb(200, 0, 0 , 0.7);
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #333333
+}
+
+h2{
+    font-style: italic;
+    text-decoration: underline;
+ color:hsl(250,100%,50%);
+}
+
+header{
+    background-image: url("https://edube.org/uploads/media/default/0001/04/portfolio.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-color:cmyk(0%,90%,100%,0%);
+    width:100%;
+    max-width:600px;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10 px grey;
+
+}
+
+main{
+    
+    background: linear-gradient(to bottom, yellow, orange);
+}
+
+p{
+    font-size:18px;
+}
+
+ul{
+    list-style-type: square;
+    line-height: 1.6;
+    padding-left: 10px;
+
+}
+
+a:link{
+    color:blue
+}
+
+a:visited{
+    color:purple
+}
+
+a:hover{
+    color: rgb(180,0,0 , 0.9);
+    outline:   2px solid red;
+}
+
+footer{
+    background-color: white;
+    
+}
